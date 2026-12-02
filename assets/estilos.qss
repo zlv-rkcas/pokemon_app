@@ -1,0 +1,85 @@
+QWidget {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QFrame#tarjetaPrincipal {
+    background-color: #1e293b;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 16px;
+}
+
+QFrame#bloqueStats {
+    background-color: rgba(15, 23, 42, 0.45);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 12px;
+}
+
+QLabel#titulo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #a5b4fc;
+    background: transparent;
+}
+
+QLabel#subtitulo {
+    font-size: 13px;
+    color: #94a3b8;
+    background: transparent;
+}
+
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateTimeEdit, QTextEdit {
+    background-color: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: #f8fafc;
+    selection-background-color: #6366f1;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus,
+QDoubleSpinBox:focus, QDateTimeEdit:focus, QTextEdit:focus {
+    border: 1px solid #6366f1;
+    background-color: rgba(15, 23, 42, 0.95);
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    selection-background-color: #6366f1;
+}
+
+QTextEdit {
+    min-height: 85px;
+}
+
+QPushButton#btnGuardar {
+    background-color: #6366f1;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QPushButton#btnGuardar:hover {
+    background-color: #4f46e5;
+}
+
+QPushButton#btnGuardar:pressed {
+    background-color: #4338ca;
+}
